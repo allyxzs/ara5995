@@ -1,0 +1,10 @@
+name: ara5995
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Life in the Countryside Planner — Planner for the week on the rural property (ARA 5995, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5995:
+    main: src/main.cr
