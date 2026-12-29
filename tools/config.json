@@ -1,0 +1,33 @@
+{
+ "n": 5995,
+ "name": "Life in the Countryside Planner",
+ "function": "Planner for the week on the rural property",
+ "palette": "#f1fa8c",
+ "layout": "barn",
+ "port": 59950,
+ "defaults": [
+  58.0,
+  14.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  43.5,
+  4.35,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned countryside week tasks",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M20 62 L60 28 L100 62 M32 54 v42 h56 V54 M52 96 V72 h16 v24\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+}
